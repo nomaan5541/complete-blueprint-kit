@@ -1,3 +1,5 @@
+> **Note:** Built during the **SheBuild / Lovable 1-day free event (March 8–9, 2026)**. Lovable automatically committed each iteration to this repository, which accounts for the high commit count on those dates.
+
 # Remix of Multiple School management system
 
 this file containes every ingle details of the project just go and build everything without stoping every gingle details are there
